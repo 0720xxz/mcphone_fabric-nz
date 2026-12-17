@@ -73,3 +73,11 @@ cd platforms/1.21.1-neoforge
 
 根目录的 `TEMPLATE_LICENSE.txt` 是另一回事：那是 NeoForged 给 MDK 模板文件的 MIT 声明，
 按其署名要求保留，与本模组自身的许可无关。
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.0720xxz.com/x/vnum?theme=dark&v=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.0720xxz.com/x/vnum?theme=light&v=6" />
+    <img src="https://ghstats.0720xxz.com/x/vnum?theme=dark&v=6" alt="访客" />
+  </picture>
+</div>
